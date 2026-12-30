@@ -1,0 +1,18 @@
+ doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title #{title} | Auth System
+    link(rel="stylesheet", href="/style.css")
+  body
+    main.card.dashboard
+      .logo AUTH
+      h1 Hello, #{username}!
+      p.subtitle You are successfully logged in.
+      .status
+        span.dot
+        | Your session is active
+      p This protected dashboard is visible only while you are signed in.
+      form(action="/logout", method="POST")
+        button.secondary(type="submit") Logout
